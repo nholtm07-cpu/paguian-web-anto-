@@ -1,0 +1,7 @@
+# Configuración de indexación para buscadores (Google, Bing, etc.)
+# Reemplaza https://TU-DOMINIO-PUBLICO.cl por tu dominio final al publicar el sitio.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://TU-DOMINIO-PUBLICO.cl/sitemap.xml

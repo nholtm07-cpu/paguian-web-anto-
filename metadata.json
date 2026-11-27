@@ -1,0 +1,8 @@
+{
+  "name": "EduInclusión Digital",
+  "description": "Plataforma de recursos educativos accesibles para familias, técnicos y profesionales de la educación. Proyecto académico de Técnico en Educación Diferencial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
